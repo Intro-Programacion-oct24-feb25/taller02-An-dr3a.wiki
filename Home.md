@@ -14,5 +14,19 @@ Bienvenidos al taller02-An-dr3a wiki!
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
 8. Dar clic derecho y escoger la opción **Run File** 
 ![image](https://github.com/user-attachments/assets/7576acba-7502-4460-b419-577f509632b1)
-9. 
+9. Escribir ls en **Git Bash** para encontrarse en la carpeta que se creo al inicio
+![image](https://github.com/user-attachments/assets/9ee247e9-1e97-4198-98a4-8d9cc235387d)
+10. Escribir cd y el nombre de la carpeta 
+![image](https://github.com/user-attachments/assets/54d45be3-48a7-4fa8-8d45-76ab6b85f5b4)
+11. Ahora si va colocar **git status**
+![image](https://github.com/user-attachments/assets/31ce5bfa-0dcf-4559-af83-2d7245c1e1b9)
+12. Escribir **git add .**
+![image](https://github.com/user-attachments/assets/b03bf0c6-35da-4368-b37a-4a2e0329c10d)
+13. Escribir ** git commit -a -m "Mi primer commit"**
+![image](https://github.com/user-attachments/assets/e0ba3dc3-90b2-47e9-aacd-55baa7796808)
+14. Escribir **git push**
+15. Va ingresar con el **Token **o su **cuenta de GitHub**
+
+
+
 
