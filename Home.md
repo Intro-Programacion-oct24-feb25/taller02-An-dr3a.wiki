@@ -11,5 +11,8 @@ Bienvenidos al taller02-An-dr3a wiki!
 6. Se va dirigir a NetBeans y va crear un nuevo proyecto 
 ![image](https://github.com/user-attachments/assets/a31218af-8bd7-42ca-8b42-78f099b812f0)
 7. En la linea 18 de **Net Beans** va colocar lo siguiente:
-
+System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+8. Dar clic derecho y escoger la opción **Run File** 
+![image](https://github.com/user-attachments/assets/7576acba-7502-4460-b419-577f509632b1)
+9. 
 
