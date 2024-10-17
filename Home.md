@@ -26,7 +26,7 @@ System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado
 ![image](https://github.com/user-attachments/assets/e0ba3dc3-90b2-47e9-aacd-55baa7796808)
 14. Escribir **git push**
 15. Va ingresar con el **Token **o su **cuenta de GitHub**
-
+15. Actualizar la pagina de GitHub y esta listo.
 
 
 
